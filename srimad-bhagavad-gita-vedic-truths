@@ -1,0 +1,117 @@
+# Srimad Bhagavad Gita – Vedic Truths
+
+## 📖 Project Overview
+
+**Srimad Bhagavad Gita – Vedic Truths** is a web-based platform developed as a **Bachelor of Computer Applications (BCA) Group Project**. The website aims to make the teachings of the Bhagavad Gita more accessible by presenting Sanskrit shlokas along with their Punjabi translations in a structured, chapter-wise format.
+
+The project combines modern web technologies with cultural and spiritual knowledge to help users explore the timeless wisdom of the Bhagavad Gita in their native language.
+
+**Website:** https://bhagavadgita.great-site.net/
+
+---
+
+## 🎯 Objectives
+
+* Preserve and promote the teachings of the Bhagavad Gita through digital technology.
+* Provide Punjabi translations of Sanskrit shlokas for better understanding.
+* Offer a simple and user-friendly interface for readers of all age groups.
+* Organize content chapter-wise for easy navigation and learning.
+* Encourage cultural awareness and spiritual education.
+
+---
+
+## ✨ Features
+
+* Chapter-wise presentation of Bhagavad Gita content.
+* Sanskrit shlokas with Punjabi translations.
+* Clean and responsive user interface.
+* Easy navigation between chapters and verses.
+* Mobile-friendly design.
+* Simple and accessible reading experience.
+
+---
+
+## 🛠️ Technologies Used
+
+### Frontend
+
+* HTML5
+* CSS3
+* JavaScript
+
+### Backend
+
+* PHP
+
+### Database
+
+* MySQL
+
+### Development Tools
+
+* XAMPP/WAMP
+* Visual Studio Code
+
+---
+
+## 📂 Project Structure
+
+```text
+├── index.php
+├── chapters/
+├── translations/
+├── assets/
+│   ├── css/
+│   ├── js/
+│   └── images/
+├── database/
+└── README.md
+```
+
+---
+
+## 🚀 Installation & Setup
+
+1. Download or clone the project repository.
+2. Install XAMPP/WAMP on your system.
+3. Place the project folder inside the web server directory (`htdocs` for XAMPP).
+4. Import the MySQL database using phpMyAdmin.
+5. Configure database credentials in the project configuration file.
+6. Start Apache and MySQL services.
+7. Open the project in your browser.
+
+```text
+http://localhost/project-folder-name
+```
+
+---
+
+## 👥 Team Project
+
+This project was developed as part of the BCA curriculum through collaborative teamwork. Each member contributed to various aspects of design, development, content organization, testing, and documentation.
+
+---
+
+## 🌟 Significance
+
+The Bhagavad Gita is one of the most influential spiritual texts in the world. By providing Punjabi translations and a digital platform for learning, this project bridges traditional wisdom and modern technology, making sacred knowledge more accessible to a wider audience.
+
+---
+
+## 🔮 Future Enhancements
+
+* Audio recitation of shlokas.
+* Search functionality for verses.
+* Multi-language translations.
+* User accounts and bookmarking.
+* Advanced filtering and navigation.
+* Mobile application integration.
+
+---
+
+## 🙏 Acknowledgements
+
+We express our gratitude to our faculty members, mentors, and team members for their guidance and support throughout the development of this project. We also acknowledge the timeless wisdom of the **Srimad Bhagavad Gita**, which inspired this initiative.
+
+**"Where there is Krishna, the Lord of Yoga, and Arjuna, the wielder of the bow, there will surely be prosperity, victory, happiness, and righteousness."**
+— Bhagavad Gita 18.78
